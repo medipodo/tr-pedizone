@@ -25,12 +25,39 @@ const Home = () => {
 
   // Buraya Pedizone uygulamasının gerçek içeriği gelmeli.
   // Şu an için sadece temiz bir placeholder bırakıyorum.
+// ... gerekli importlar (örneğin, ana sayfa bileşeni)
+import { useEffect } from "react";
+import "./App.css";
+import { BrowserRouter, Routes, Route } from "react-router-dom";
+import axios from "axios";
+// import HomePage from './components/HomePage'; // Gerçek ana sayfa bileşeniniz
+
+const BACKEND_URL = process.env.REACT_APP_BACKEND_URL;
+const API = `${BACKEND_URL}/api`;
+
+// Bu, uygulamanın ana bileşeni olmalı.
+const Home = () => {
+  // ... API çağrıları veya diğer mantık
+
+// ... gerekli importlar (örneğin, ana sayfa bileşeni)
+import { useEffect } from "react";
+import "./App.css";
+import { BrowserRouter, Routes, Route } from "react-router-dom";
+import axios from "axios";
+// import HomePage from './components/HomePage'; // Gerçek ana sayfa bileşeniniz
+
+const BACKEND_URL = process.env.REACT_APP_BACKEND_URL;
+const API = `${BACKEND_URL}/api`;
+
+// Bu, uygulamanın ana bileşeni olmalı.
+const Home = () => {
+  // ... API çağrıları veya diğer mantık
+
   return (
     <div className="App-container">
-      <header className="App-header">
-        <h1>Pedizone Uygulaması</h1>
-        <p>Uygulamanın içeriği burada render edilecek.</p>
-      </header>
+      {/* Buraya Pedizone uygulamasının gerçek içeriğini koyun */}
+      {/* Örneğin: <HomePage /> */}
+      <p>Lütfen bu placeholder'ı uygulamanızın gerçek içeriğiyle değiştirin.</p>
     </div>
   );
 };
@@ -48,5 +75,11 @@ function App() {
     </div>
   );
 }
+
+export default App;
+
+
+export default App;
+
 
 export default App;
